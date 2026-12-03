@@ -15,3 +15,5 @@ unfocused-split-fill = #808080
 split-divider-color = #7b7b7b
 
 font-family = GeistMono NFM
+# this is how you get coding ligatures back after Geist 1.7.0
+font-feature = ss11
