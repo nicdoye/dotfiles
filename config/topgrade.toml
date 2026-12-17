@@ -23,12 +23,14 @@ disable = [
     "claude_code_plugins",
     "hermes_agent",
     "mas",
-    "cargo"
+    "cargo",
+    "pi",
+    "antigravity"
 ]
 
 assume_yes = true
 
-no_retry = true
+#no_retry = true
 
 cleanup = true
 
