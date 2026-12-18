@@ -1,6 +1,7 @@
 [misc]
 disable = [ 
 #    "antibody",
+    "git_repos",
     "containers",
     "github_cli_extensions",
     "vim",
@@ -25,7 +26,8 @@ disable = [
     "mas",
     "cargo",
     "pi",
-    "antigravity"
+    "antigravity",
+    "antigravity_cli"
 ]
 
 assume_yes = true
@@ -34,6 +36,7 @@ assume_yes = true
 
 cleanup = true
 
+# git_repos above
 [git]
 repos = []
 
